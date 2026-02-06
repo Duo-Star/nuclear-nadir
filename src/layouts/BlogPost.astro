@@ -13,6 +13,12 @@ const { title, description, pubDate, updatedDate, heroImage } = Astro.props;
 
 <html lang="en">
 	<head>
+        <link
+                rel="stylesheet"
+                href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+                integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFas9Dcbe5j"
+                crossorigin="anonymous"
+        />
 		<BaseHead title={title} description={description} />
 		<style>
 			main {
